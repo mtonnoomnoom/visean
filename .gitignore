@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Mật khẩu, token
+.env
+.streamlit/secrets.toml
+
+# Dữ liệu NEU-ESC và mọi file chứa nguyên văn câu của bộ dữ liệu
+/data/
+NEU_ESC*/
+notebooks/*.zip
+results/annotations/
+results/*_predictions.csv
+results/*_proba.csv
+
+# Mô hình (GitHub chặn file trên 100 MB) và VnCoreNLP (chương trình tự tải)
+/models/
+/vncorenlp/
+*.zip
+*.safetensors
+*.joblib
+
+# Giấy tờ cá nhân, ghi chú riêng
+*.docx
+*.pdf
+KICH_BAN_DEMO.md

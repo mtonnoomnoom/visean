@@ -1,0 +1,14 @@
+[server]
+address = "127.0.0.1"   # chỉ máy này mở được
+headless = true         # start_ui.py tự mở trình duyệt; không hỏi email lần đầu chạy
+maxUploadSize = 20      # MB
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"   # ẩn nút Deploy và menu dành cho lập trình viên
+
+[theme]
+base = "light"
+primaryColor = "#257de0"

@@ -1,0 +1,63 @@
+{
+  "n": 6613,
+  "accuracy": 0.6892484500226826,
+  "macro_precision": 0.17231211250567066,
+  "macro_recall": 0.25,
+  "macro_f1": 0.20401038403007787,
+  "per_label": {
+    "neutral": {
+      "precision": 0.6892484500226826,
+      "recall": 1.0,
+      "f1": 0.8160415361203115,
+      "support": 4558
+    },
+    "positive": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 834
+    },
+    "negative": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1046
+    },
+    "toxic": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 175
+    }
+  },
+  "confusion_matrix": [
+    [
+      4558,
+      0,
+      0,
+      0
+    ],
+    [
+      834,
+      0,
+      0,
+      0
+    ],
+    [
+      1046,
+      0,
+      0,
+      0
+    ],
+    [
+      175,
+      0,
+      0,
+      0
+    ]
+  ],
+  "macro_f1_ci95": [
+    0.2021171171171171,
+    0.20601049168667201
+  ]
+}
