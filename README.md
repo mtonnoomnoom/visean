@@ -1,4 +1,6 @@
-# visent
+# visean
+
+**VI**etnamese **SE**ntiment **AN**alysis. Thư mục và package trong code tên là `visent`.
 
 Phân tích cảm xúc cho câu tiếng Việt: trung tính, tích cực, tiêu cực, độc hại. Mô hình là PhoBERT-base-v2 fine-tune trên NEU-ESC, chạy trên máy cá nhân qua giao diện web, REST API hoặc dòng lệnh. Trên 6.613 câu test, Macro-F1 đạt 0,7626 với 4 nhãn, so với 0,7106 của TF-IDF + SVM.
 
@@ -6,11 +8,18 @@ Phân tích cảm xúc cho câu tiếng Việt: trung tính, tích cực, tiêu 
 
 - Cài đặt từng bước trên Windows: [HUONG_DAN_CAI_DAT.md](HUONG_DAN_CAI_DAT.md)
 
-> Kho mã này không kèm dữ liệu và mô hình. Sau khi tải về, cần tự đặt `visent_model.zip` vào `models/`, hoặc xin quyền tải NEU-ESC rồi huấn luyện lại theo mục [Chạy lại từ đầu](#chạy-lại-từ-đầu).
+> Kho mã này không kèm dữ liệu và mô hình. Tải mô hình [visent_model.zip trên Google Drive](https://drive.google.com/file/d/1FgIOzIXjMYAhdXUi_Oup_nxLxPqii3yG/view?usp=sharing) (816 MB), tạo thư mục `models` và đặt file zip vào đó, không cần giải nén. Muốn tự huấn luyện thì xin quyền tải NEU-ESC rồi làm theo mục [Chạy lại từ đầu](#chạy-lại-từ-đầu).
 
 ## Chạy nhanh
 
-Cần Python 3.10 trở lên và Java 8 trở lên. Đặt `visent_model.zip` vào `models/`, rồi:
+Cần Python 3.10 trở lên và Java 8 trở lên. Tải mã nguồn vào thư mục `visent`:
+
+```powershell
+git clone https://github.com/mtonnoomnoom/visean.git visent
+cd visent
+```
+
+Đặt `visent_model.zip` vào `models/`, rồi:
 
 ```powershell
 python -m venv $HOME\venvs\visent
@@ -157,4 +166,4 @@ Câu người dùng nhập phải qua `normalize_user_text` rồi `Segmenter`.
 
 ## Giấy phép
 
-PhoBERT-base-v2 dùng AGPL-3.0, VnCoreNLP dùng GPL-3.0. Trang NEU-ESC gắn nhãn `apache-2.0` và ghi "for research and educational purposes", nhưng người tải phải đồng ý điều kiện trên Hugging Face và bài báo không ghi giấy phép. Vì điều khoản chưa rõ, đồ án không đưa lên nơi công khai các file chứa nguyên văn câu của bộ dữ liệu: `data/`, hai file zip trong `notebooks/`, `results/annotations/`, `results/*_predictions.csv` và `results/*_proba.csv`. `.gitignore` đã bỏ qua các file này.
+[PhoBERT-base-v2](https://huggingface.co/vinai/phobert-base-v2) dùng AGPL-3.0, VnCoreNLP dùng GPL-3.0. Mô hình `visent_model.zip` được fine-tune từ PhoBERT-base-v2 nên cũng theo AGPL-3.0. Trang NEU-ESC gắn nhãn `apache-2.0` và ghi "for research and educational purposes", nhưng người tải phải đồng ý điều kiện trên Hugging Face và bài báo không ghi giấy phép. Vì điều khoản chưa rõ, đồ án không đưa lên nơi công khai các file chứa nguyên văn câu của bộ dữ liệu: `data/`, hai file zip trong `notebooks/`, `results/annotations/`, `results/*_predictions.csv` và `results/*_proba.csv`. `.gitignore` đã bỏ qua các file này.

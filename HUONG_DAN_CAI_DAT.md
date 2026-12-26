@@ -30,9 +30,9 @@ Môi trường nằm ở `C:\Users\<tên>\venvs\visent`, ngoài thư mục đồ
 
 ## 3. Đặt mô hình
 
-Chép `visent_model.zip` (816 MB) vào thư mục `models`, để nguyên file zip. Chương trình tự giải nén ở lần chạy đầu.
+Tải [visent_model.zip trên Google Drive](https://drive.google.com/file/d/1FgIOzIXjMYAhdXUi_Oup_nxLxPqii3yG/view?usp=sharing) (816 MB). Google báo không quét được virus vì file quá lớn, bấm **Vẫn tải xuống**. Tạo thư mục `models` trong thư mục đồ án nếu chưa có, chép file vào đó và để nguyên file zip. Chương trình tự giải nén ở lần chạy đầu.
 
-File này không có trên GitHub vì quá lớn; nó nằm ở Google Drive của người làm đồ án, mục `visent_phobert`. Không có file đó thì chương trình chạy bằng mô hình TF-IDF `models\tfidf_lr_4.joblib` và ghi rõ điều này trên giao diện. Bản tải từ GitHub cũng chưa có mô hình TF-IDF: xem mục "Chạy lại từ đầu" trong README.md để tự huấn luyện.
+Không có file đó thì chương trình chạy bằng mô hình TF-IDF `models\tfidf_lr_4.joblib` và ghi rõ điều này trên giao diện. Bản tải từ GitHub cũng chưa có mô hình TF-IDF: xem mục "Chạy lại từ đầu" trong README.md để tự huấn luyện.
 
 ## 4. Chạy
 
